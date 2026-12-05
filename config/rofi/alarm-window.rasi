@@ -27,7 +27,7 @@ element normal normal {
 element selected normal, element selected active {  
 	background-color: inherit;
     border-radius: 8px;    
-    text-color: @teal;
+    text-color: @lavender;
 }
 
 element-icon {
