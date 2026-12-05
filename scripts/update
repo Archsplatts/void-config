@@ -1,0 +1,2 @@
+#!/bin/bash
+xfce4-terminal -x bash -c "sudo xbps-install -Syu; echo; echo 'Appuyer sur une touche pour quitter...'; read -sn1"

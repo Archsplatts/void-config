@@ -1,0 +1,21 @@
+#!/bin/bash
+CHANNELS=("")
+live=()
+
+for ch in "${CHANNELS[@]}"; do
+  body='{"query":"query($login: String!) { user(login: $login) { stream { id } } }","variables":{"login":"'"$ch"'"}}'
+  resp=$(curl -s -X POST "https://gql.twitch.tv/gql" \
+    -H "Client-Id: kimne78kx3ncx6brgo4mv6wki5h1ko" \
+    -H "Content-Type: application/json" \
+    -d "$body")
+  if echo "$resp" | grep -q '"stream":{"id"'; then
+    live+=("$ch")
+  fi
+done
+
+if [ ${#live[@]} -gt 0 ]; then
+  tooltip="${live[*]}"
+  echo "{\"text\":\"● ${#live[@]}\",\"alt\":\"live\",\"class\":\"live\",\"tooltip\":\"$tooltip\"}"
+else
+  echo "{\"text\":\"\",\"alt\":\"offline\",\"class\":\"offline\",\"tooltip\":\"Aucune chaîne en live\"}"
+fi   
