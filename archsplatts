@@ -1,0 +1,171 @@
+#!/bin/bash
+
+set -euo pipefail
+
+VERT='\033[0;32m'
+JAUNE='\033[1;33m'
+NC='\033[0m'
+
+echo -e "${VERT}                                   ▄▄                    ${NC}"
+echo -e "${VERT}                  █▄                ██       █▄  █▄      ${NC}"
+echo -e "${VERT}       ▄          ██                ██      ▄██▄▄██▄     ${NC}"
+echo -e "${VERT} ▄▀▀█▄ ████▄▄███▀ ████▄ ▄██▀█ ████▄ ██ ▄▀▀█▄ ██  ██ ▄██▀█${NC}"
+echo -e "${VERT} ▄█▀██ ██   ██    ██ ██ ▀███▄ ██ ██ ██ ▄█▀██ ██  ██ ▀███▄${NC}"
+echo -e "${VERT}▄▀█▄██▄█▀  ▄▀███▄▄██ ███▄▄██▀▄████▀▄██▄▀█▄██▄██ ▄███▄▄██▀${NC}"
+echo -e "${VERT}                              ██                         ${NC}"
+echo -e "${VERT}                              ▀                          ${NC}"
+
+echo -e "${JAUNE}Bienvenue dans le script de configuration Archsplatts Void Linux!${NC}\n"
+
+if [ -t 0 ]; then
+    read -p "Appuyez sur Entrée pour continuer... "
+fi  
+
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
+echo -e "${JAUNE}[1/5] Mise à jour de Void${NC}"
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+
+sudo xbps-install -Syu
+
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
+echo -e "${JAUNE}[2/5] Installation des paquets${NC}"
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+
+	PKGS=(
+		"bat"
+		"btop"
+		"cliphist"
+		"cronie"
+		"dust"
+		"easytag"
+		"eza"
+		"fastfetch"
+		"flameshot"
+		"flatpak"
+		"foot"
+		"galculator"
+		"gammastep"
+		"grim"
+		"gnome-disk-utility"
+		"impression"
+		"jq"
+		"kvantum"
+		"LACT"
+		"lollypop"
+		"mako"
+		"mangowc"
+		"mesa-vaapi"
+		"mesa-vulkan-radeon"
+		"micro"
+		"noto-fonts-cjk"
+		"noto-fonts-emoji"
+		"noto-fonts-ttf"
+		"numlockx"
+		"nwg-look"
+	    "papirus-folders"
+		"papirus-icon-theme"
+		"poppler"
+		"qbittorrent"
+		"qt5-styleplugins"
+		"qt5ct"
+		"qt6ct"
+		"rofi"
+		"rtkit"
+		"sddm"
+		"slurp"
+		"starship"
+		"socklog-void"
+		"swaybg"
+		"swayidle"
+		"swaylock"
+		"terminus-font"
+		"thunar-archive-plugin"
+		"thunderbird"
+		"timeshift"
+		"trash-cli"
+		"ufw"
+		"unzip"
+		"vulkan-loader"
+		"Waybar"
+		"wev"
+		"wl-clipboard"
+		"wl-clip-persist"
+		"xarchiver"
+		"xfce4-clipman-plugin"
+		"xfce4-screenshooter"
+		"xfce4-whiskermenu-plugin"
+		"xmirror"
+		"xtools"
+		"xz"
+		"yazi"
+		"zathura"
+		"zathura-pdf-mupdf"
+		"zip"
+		"zsh"
+		"zsh-autosuggestions"
+		"zsh-syntax-highlighting"		
+	)
+
+sudo xbps-install -Sy "${PKGS[@]}"
+chsh -s /bin/zsh
+
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
+echo -e "${JAUNE}[3/5] Gestion des services${NC}"
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+
+sudo ln -sf /etc/sv/cronie /var/service/
+sudo ln -sf /etc/sv/nanoklogd /var/service/
+sudo ln -sf /etc/sv/socklog-unix /var/service/
+sudo ln -sf /etc/sv/ufw /var/service/
+sudo ufw enable
+
+sudo rm -f /var/service/agetty-tty4
+sudo rm -f /var/service/agetty-tty5
+sudo rm -f /var/service/agetty-tty6
+
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
+echo -e "${JAUNE}[4/5] Copie des dotfiles${NC}"
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+
+mkdir -p "$HOME/.local/share/applications"
+mkdir -p "$HOME/.local/share/icons"
+mkdir -p "$HOME/.local/share/fonts"
+mkdir -p "$HOME/.local/share/themes"
+mkdir -p "$HOME/.local/share/xfce4/terminal/colorschemes"
+mkdir -p "$HOME/.scripts"
+mkdir -p "$HOME/Notes"
+mkdir -p "$HOME/Images/Captures"
+mkdir -p "$HOME/Images/Wallpapers"
+
+cp -r "$HOME/void-config/share/applications"/* "$HOME/.local/share/applications/"
+cp -r "$HOME/void-config/config"/* "$HOME/.config/"
+cp -r "$HOME/void-config/Notes"/* "$HOME/Notes/"
+cp -r "$HOME/void-config/scripts"/* "$HOME/.scripts/"
+sudo cp "$HOME/void-config/scripts/fstrim" "/etc/cron.weekly/"
+sudo cp "$HOME/void-config/scripts/maintenance" "/etc/cron.weekly/"
+sudo cp "$HOME/void-config/018.png" "/usr/share/void-artwork/"
+cp "$HOME/void-config/share/catppuccin-mocha.theme" "$HOME/.local/share/xfce4/terminal/colorschemes/"
+cp "$HOME/void-config/sunken-tower.png" "$HOME/Images/Wallpapers/"
+cp "$HOME/void-config/zshrc" "$HOME/.zshrc"
+
+sudo chmod u+x "/etc/cron.weekly/fstrim"
+sudo chmod u+x "/etc/cron.weekly/maintenance"
+chmod u+x "$HOME/.config/rofi/scripts"/*
+chmod u+x "$HOME/.scripts"/*
+
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
+echo -e "${JAUNE}[5/5] Catppuccin papirus folders${NC}"
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+
+git clone https://github.com/catppuccin/papirus-folders.git
+cd papirus-folders
+sudo cp -r src/* /usr/share/icons/Papirus
+papirus-folders -C cat-mocha-teal
+
+rm -rf "$HOME/void-config"
+
+echo -e "${VERT}╔════════════════════════════════════════╗${NC}"
+echo -e "${VERT}║  Installation terminée avec succès !   ║${NC}"
+echo -e "${VERT}╚════════════════════════════════════════╝${NC}\n"
+
+echo -e "${JAUNE}⚠ Veuillez redémarrer votre système pour appliquer tous les changements.${NC}\n"
