@@ -35,7 +35,7 @@ element normal normal {
 
 element selected normal, element selected active {
     background-color: inherit;
-    text-color: @teal;
+    text-color: @lavender;
 }
 
 entry {
@@ -85,7 +85,7 @@ textbox {
 window {
     background-color: rgba(30,30,46,0.90);
     border: 3px;
-    border-color: @teal;
+    border-color: @lavender;
     border-radius: 8px;
     padding: 14px;
     transparency: "real";
