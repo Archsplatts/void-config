@@ -23,33 +23,34 @@
             "key": "├─ ",
             "keyColor": "blue"
         },
-        {
-            "type": "memory",
-            "key": "├─ ",
-            "keyColor": "blue"
-        },
 		{
+		    "type": "memory",
+		    "key": "├─ ",
+		    "keyColor": "blue"
+		},
+        {
             "type": "disk",
             "key": "├─󰋊 ",
             "keyColor": "blue"
         },
         {
-            "type": "display",
-            "key": "├─󱄄 ",
-            "keyColor": "blue"
+            "type": "sound",
+            "key": "├─󰕾 ",
+            "keyColor": "blue",
+            "format": "Air 192|4 Pro"
         },
         {
-            "type": "sound",
-            "key": "╰─󰕾 ",
-            "keyColor": "blue",
-            "format": "Air 192 4 Pro"
+            "type": "display",
+            "key": "╰─󱄄 ",
+            "keyColor": "blue"
         },
+
         {
          "type": "custom",
          "format": "\u001b[90m└────────────────────────────────────────────┘"
         },
         "break",
- 		{
+ {
          "type": "custom",
          "format": "\u001b[90m┌────────────────────────────────────────────┐"
     	},	       
@@ -57,11 +58,17 @@
 		    "type": "os",
 		    "key": "╭─ ", 
 		    "keyColor": "green",
-		    "format": "Void"		    
+		    "format": "Void"
+		    
 		},
 		{
 		    "type": "kernel",
 		    "key": "├─ ",
+		    "keyColor": "green"
+		},
+		{
+		    "type": "initsystem",
+		    "key": "├─󰒔 ",
 		    "keyColor": "green"
 		},
 		{
@@ -70,22 +77,21 @@
 		    "keyColor": "green"
 		},
 		{
+		    "type": "command",
+		    "key": "├─ ",
+		    "keyColor": "green",
+		    "text": "basename \"$SHELL\""
+		},
+		{
 		    "type": "terminal",
 		    "key": "├─ ",
 		    "keyColor": "green",
-		    "format": "xfce4-terminal"
-		},
-		{
-		    "type": "custom",
-		    "key": "├─ ",
-		    "keyColor": "green",
-		    "format": "Zsh"
+		    "format": "foot" 
 		},
 		{
 		    "type": "wm",
-		    "key": "╰─ ",
+		    "key": "╰─ ",
 		    "keyColor": "green",
-		    "format": "XFCE"
 		},
 		{
 		 "type": "custom",
