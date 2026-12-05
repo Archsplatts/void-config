@@ -27,7 +27,7 @@ element normal normal {
 element selected normal, element selected active {
     background-color: inherit;
     border-radius: 8px;
-    text-color: @teal;
+    text-color: @lavender;
 }
 
 element-icon {
@@ -64,7 +64,7 @@ mainbox {
 window {
     background-color: rgba(30, 30, 46, 0.90);
     border: 3px;
-    border-color: @teal;
+    border-color: @lavender;
     border-radius: 8px;
     icon-theme: "Papirus";
     modes: "drun,run";
