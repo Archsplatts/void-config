@@ -57,6 +57,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 		"mesa-vaapi"
 		"mesa-vulkan-radeon"
 		"micro"
+		"mpv"
 		"noto-fonts-cjk"
 		"noto-fonts-emoji"
 		"noto-fonts-ttf"
