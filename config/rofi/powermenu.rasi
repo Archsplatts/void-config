@@ -25,7 +25,7 @@ element selected normal, element selected active {
    	background-color: @surface1;
     border-radius: 8px;
     padding: 10px;
-    text-color: @teal;
+    text-color: @lavender;
 }
 
 element-text {
@@ -57,7 +57,7 @@ mainbox {
 window {
 	background-color: rgba(30,30,46,0.90); 
 	border: 3px; 
-	border-color: @teal;
+	border-color: @lavender;
 	border-radius: 8px;
 	padding: 8px;
 	transparency: "real";
