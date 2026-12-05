@@ -1,0 +1,9 @@
+{
+"mango/window": {
+	"format": "{title}",
+	"icon": true,
+	"icon-size": 18,
+	"max-length": 35,
+	"tooltip": false
+	}
+}
