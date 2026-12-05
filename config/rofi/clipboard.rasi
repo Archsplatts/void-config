@@ -6,6 +6,7 @@
 }
 
 configuration {
+    click-to-exit: false;
     columns: 2;
     font: "UbuntuNerd Font 15";
     hover-select: true;
