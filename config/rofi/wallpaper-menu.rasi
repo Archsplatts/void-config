@@ -3,7 +3,7 @@
     background: rgba(30, 30, 46, 0.90);
     background-alt: #313244;
     foreground: #c6d0f5;
-    selected: #94e2d5;
+    selected: #b4befe;
     urgent: #E06B74FF;
 }
 
