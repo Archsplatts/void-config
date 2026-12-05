@@ -3,3 +3,4 @@ Type=Application
 Exec=/home/bloodsplatts/.opt/REAPER/reaper
 Name=Reaper
 Icon=cockos-reaper
+Hidden=true
