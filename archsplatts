@@ -168,6 +168,7 @@ cd papirus-folders
 sudo cp -r src/* /usr/share/icons/Papirus
 papirus-folders -C cat-mocha-lavender
 
+cd "$HOME"
 rm -rf "$HOME/void-config"
 
 echo -e "${VERT}╔════════════════════════════════════════╗${NC}"
