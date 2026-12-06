@@ -141,7 +141,7 @@ mkdir -p "$HOME/Images/Wallpapers"
 cd "$HOME/void-config/"
 
 cp -r "config"/* "$HOME/.config/"
-cp -r "Notes"/* "$HOME/Notes/"
+cp -r "notes"/* "$HOME/Notes/"
 cp -r "scripts"/* "$HOME/.scripts/"
 sudo cp "scripts/fstrim" "/etc/cron.weekly/"
 sudo cp "scripts/maintenance" "/etc/cron.weekly/"
