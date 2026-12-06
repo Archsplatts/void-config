@@ -13,6 +13,7 @@ window#waybar {
 #workspaces {
 	font-size: 18px;
 }
+
 #workspaces button {
     background: transparent;
 	border-radius: 4px;
@@ -101,7 +102,7 @@ window#waybar {
 
 #network {
 	color: @blue;
-	font-size: 16px;
+	font-size: 18px;
 	padding-left: 6px;
 	padding-right: 4px;
 }
