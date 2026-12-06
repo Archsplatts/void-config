@@ -108,7 +108,8 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 	)
 
 sudo xbps-install -Sy "${PKGS[@]}"
-chsh -s /bin/zsh
+
+chsh -s /bin/zsh || echo "Changez le shell manuellement"
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}[3/5] Gestion des services${NC}"
