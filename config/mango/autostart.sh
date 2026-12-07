@@ -3,14 +3,14 @@
 set +e
 
 pipewire &
-wireplumber &
-pipewire-pulse &
+#wireplumber &
+#pipewire-pulse &
 
 swaybg -i ~/Images/Wallpapers/sunken-tower.png >/dev/null 2>&1 &
 
 mako >/dev/null 2>&1 &
 
-waybar -c ~/.config/mango/waybar/config.jsonc -s ~/.config/mango/waybar/style.css >/dev/null 2>&1 &
+waybar 2>&1 &
 
 /usr/libexec/xfce-polkit 2>&1 &
 
