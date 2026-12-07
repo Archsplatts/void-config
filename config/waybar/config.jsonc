@@ -1,0 +1,106 @@
+{
+	"layer": "top",
+	"position": "bottom",
+	"height": 34,
+	"spacing": 0,
+	"reload_style_on_change": true,
+	
+	"modules-left": ["mango/workspaces"],
+
+	"modules-center": ["mango/window"],
+	
+	"modules-right": [
+		"tray",
+		"pulseaudio",
+		"custom/twitch",
+		"network",
+		"clock" ],
+
+	"mango/workspaces": {
+	 	"tag-filter": [1, 2, 3, 4],
+	 	"format": "{icon}",
+     	"format-icons": {
+        	"1": "󰈹",
+        	"2": "",
+        	"3": "󰋅",
+        	"4": "󰔛"
+     	}
+	},
+	
+	"mango/window": {
+		"format": "{title}",
+		"icon": true,
+		"icon-size": 18,
+		"max-length": 35,
+		"tooltip": false
+		},
+	
+  	"tray": {
+    	"icon-size": 20,
+    	"spacing": 8,
+    	"tooltip": false
+    },
+    
+	"pulseaudio": {
+    	"format": "{icon}",
+    	"format-bluetooth": "{icon}",
+    	"format-muted": "󰕿",
+    	"format-icons": {
+        	"headphone": "󰋋",
+        	"hands-free": "",
+        	"headset": "",
+        	"phone": "",
+        	"phone-muted": "",
+        	"portable": "",
+        	"car": "",
+        	"default": ["󰖀", "󰕾"]
+    	},
+    	"scroll-step": 1,
+    	"on-click": "pavucontrol",
+    	"tooltip": false,
+    	"ignored-sinks": ["Easy Effects Sink"]
+	},
+	
+	"custom/twitch": {
+	        "format": "{icon}",
+	        "interval": 300,
+	        "return-type": "json",
+    		"format-icons": {
+        		"live": "",
+        		"offline": ""
+        	},
+        	"exec": "$HOME/.scripts/twitch",
+        	"tooltip": true,
+        	"tooltip-format": "{tooltip}",
+	        "on-click": "xdg-open https://twitch.tv/directory/following"
+	},
+
+	"network": {
+	    "format-ethernet": "󰈀\u00A0",
+	    "format-disconnected": "󰈀\u00A0",
+	    "tooltip-format-ethernet": "Connecté",
+	    "tooltip-format-disconnected": "Deconnecté",
+	    "on-click": "nm-connection-editor",
+	    "tooltip": false
+	},  
+
+ 	"clock": {
+		"locale": "fr_FR.UTF-8",
+		"format": "{:L%A %H:%M}",
+		"tooltip-format": "{calendar}",
+		"tooltip-delay": 0, 
+	          "calendar": {
+	              "mode": "month",
+	              "on-scroll": 1,
+	              "format": {
+	                  "months": "<span color='#cba6f7'><b>{}</b></span>",
+	                  "days": "<span color='#cdd6f4'><b>{}</b></span>",
+	  	              "weekdays": "<span color='#f9e2af'><b>{}</b></span>",
+	                  "today": "<span color='#f5e0dc'><b><u>{}</u></b></span>"
+	          }
+	    },
+		"interval": 60,
+		"timezone": "Europe/Paris",
+		"on-click": "foot calcurse"
+	}   	
+}
