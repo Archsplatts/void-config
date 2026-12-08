@@ -89,9 +89,10 @@
 		    "format": "foot" 
 		},
 		{
-		    "type": "wm",
+		    "type": "command",
 		    "key": "╰─ ",
 		    "keyColor": "green",
+		    "text": "mmsg get version | jq -r '\"Mango \" + (.version | sub(\"\\\\(release\\\\)\"; \"\"))'"
 		},
 		{
 		 "type": "custom",
