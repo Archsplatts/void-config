@@ -47,6 +47,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 		"gammastep"
 		"grim"
 		"gnome-disk-utility"
+		"GTK-NoCSD"
 		"impression"
 		"jq"
 		"kvantum"
