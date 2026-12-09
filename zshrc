@@ -14,15 +14,23 @@ alias search="xbps-query -Rs"
 alias update="sudo xbps-install -Syu"
 
 #   UTILS
+alias batz="bat $HOME/.zshrc"
+alias bdl="$HOME/.scripts/brave-release && cd $HOME/Téléchargements/"
 alias c="clear"
 alias cdt="cd $HOME/Téléchargements"
 alias class="xprop | grep WM_CLASS"
+alias drs="sudo micro /usr/share/wayland-sessions/mango.desktop"
 alias ff="fastfetch"
 alias fm="yazi"
 alias ls="eza --icons --group-directories-first"
+alias pfc="$HOME/.scripts/papirus-folders -C"
 alias rm="trash -v"
 alias svl="ls /var/service"
 alias theme="$HOME/.scripts/theme"
+alias vkp="sudo vkpurge rm all"
+alias vmon="$HOME/.scripts/libvirt-activation"
+alias vmoff="$HOME/.scripts/libvirt-desactivation"
+alias window="mmsg get all-clients | jq ."
 alias zshrc="micro $HOME/.zshrc && source $HOME/.zshrc"
 
 #   FLATPAK
