@@ -1,19 +1,20 @@
-  Paquets dépôts Void
-Ajouter un programme			add <paquet>
-Désinstaller un programme		del <paquet>
-Rechercher un programme			search <paquet>
-
-  Système
-Update							Windows + U
-Maintenance						Windows + M
-
-  Raccourcis clavier
-Gestionnaire de tâches			Windows + Echap
-Gestionnaire de fichiers		Windows + E
-Powermenu						Windows + P
-Fermer la fenêtre				Windows + Q
-Applications					Windows + D
-Plein écran						Windows + F
-Terminal						Windows + Entrée
-Configuration					Windows + C
-Web browser						Windows + B
+	󰚩  Ask Brave (I.A) 					SUPER + A
+	󰔛  Alarmes						SUPER + Shift + A
+	  Fichiers  						SUPER + E
+	  Mise à jour						SUPER + U
+	  Powermenu 					SUPER + P
+	󰕾  Pavucontrol					SUPER + Shift + P
+	  Terminal						SUPER + Entrée
+	  Fermer la fenêtre 				SUPER + Q 
+	󰍜  Applications 					SUPER + D
+	  Discord							SUPER + Shift + D
+	  Plein écran 						SUPER + F
+	󰋆  Soundshed Guitar 				SUPER + G
+	  Configuration Mango			SUPER + M
+	  Thunderbird					SUPER + Shift + T
+	󰊄  Editeur de texte 				SUPER + W
+	  Config							SUPER + C
+	  Calendrier						SUPER + Shift + C		
+	  Presse papiers 					SUPER + V
+	󰈹  Navigateur internet 			SUPER + B 
+	  Menu Twitch					SUPER + Shift + B
