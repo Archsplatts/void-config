@@ -2,7 +2,7 @@
 
 configuration {
 	click-to-exit: false;
-    font: "UbuntuNerd Font 13";
+    font: "UbuntuNerd Font 14";
 }
 
 element alternate normal {
@@ -10,7 +10,9 @@ element alternate normal {
     text-color: @text;
 }
 
-element normal normal { background-color: transparent; }
+element normal normal {
+    background-color: transparent;
+}
 
 element selected normal, element selected active {
     background-color: inherit;
@@ -22,22 +24,22 @@ element-text { text-color: inherit; }
 inputbar { enabled: false; }
 
 listview {
-	border: 0; 
-	columns: 1;
-    lines: 13;
- 	padding: 2px 0px 0px;
-	scrollbar: false;
-    spacing: 6px;    
+    border: 0;
+    columns: 1;
+    lines: 20;
+    padding: 2px 0px 0px;
+    scrollbar: false;
+    spacing: 6px;
 }
 
 mainbox { padding: 14px; }
 
 window {
-	background-color: rgba(30,30,46,0.90);  
-	transparency: "real";
-	border: 3px;
-	border-color: @lavender;
-	border-radius: 8px;
-	margin: 0px 0px 0px 8px;	    
-    width: 25%;        
+    background-color: rgba(30,30,46,0.90);
+    border: 3px;
+    border-color: @lavender;
+    border-radius: 8px;
+    margin: 0px 0px 0px 8px;
+    transparency: "real";
+    width: 566;
 }   
