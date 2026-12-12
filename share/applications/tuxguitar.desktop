@@ -3,4 +3,6 @@ Type=Application
 Name=TuxGuitar
 Exec=/home/bloodsplatts/.opt/Tuxguitar/tuxguitar.sh
 Icon=tuxguitar
+Categories=Audio
+Comment=Lire et jouer des tablatures
 Hidden=true
