@@ -12,7 +12,7 @@ mako >/dev/null 2>&1 &
 
 waybar 2>&1 &
 
-/usr/libexec/xfce-polkit 2>&1 &
+GTK_CSD=1 /usr/libexec/xfce-polkit 2>&1 &
 
 gammastep >/dev/null 2>&1 &
 
