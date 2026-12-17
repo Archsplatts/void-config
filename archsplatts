@@ -154,7 +154,6 @@ cp -r "share/applications"/* "$HOME/.local/share/applications/"
 cp "share/catppuccin-mocha.theme" "$HOME/.local/share/xfce4/terminal/colorschemes/"
 sudo cp "018.png" "/usr/share/void-artwork/"
 cp "sunken-tower.png" "$HOME/Images/Wallpapers/"
-cp xfce4-keyboard-shortcuts.xml "$HOME/.config/xfce4/xfconf/xfce-perchannel-xml/"
 cp "zshrc" "$HOME/.zshrc"
 
 sudo chmod u+x "/etc/cron.weekly/fstrim"
