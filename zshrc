@@ -33,6 +33,7 @@ alias vkp="sudo vkpurge rm all"
 alias vmon="$HOME/.scripts/libvirt-activation"
 alias vmoff="$HOME/.scripts/libvirt-desactivation"
 alias window="mmsg get all-clients | jq ."
+alias wipe="cliphist wipe && rm -r $HOME/.cache/cliphist/db"
 alias zshrc="micro $HOME/.zshrc && source $HOME/.zshrc"
 
 #   FLATPAK
