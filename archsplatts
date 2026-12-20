@@ -54,7 +54,8 @@ TERM=(
 	"zsh-syntax-highlighting"
 )
 
-sudo xbps-install -Sy "${APPS[@]}" "${MANGO[@]}" "${MISC[@]}" "${TERM[@]}"
+sudo xbps-install -Sy \
+"${APPS[@]}" "${MANGO[@]}" "${MISC[@]}" "${TERM[@]}"
 
 chsh -s /bin/zsh || echo "Changez le shell manuellement"
 
