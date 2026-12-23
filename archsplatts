@@ -28,8 +28,9 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 sudo xbps-install -Syu
 
 APPS=(
-	"easytag" "gnome-disk-utility" "impression"	"LACT" "lollypop"
-	"mpv" "qbittorrent" "thunderbird" "zathura" "zathura-pdf-mupdf"
+	"easytag" "galculator" "gnome-disk-utility" "impression" "LACT" 
+	"lollypop" "nwg-look" "mpv" "qbittorrent" "thunderbird" "timeshift" 
+	"zathura" "zathura-pdf-mupdf"
 )
 
 MANGO=(
@@ -39,11 +40,11 @@ MANGO=(
 )
 
 MISC=(
-	"cronie" "flatpak" "galculator" "GTK-NoCSD" "kvantum" "mesa-vaapi" 
+	"cronie" "flatpak" "GTK-NoCSD" "kvantum" "mesa-vaapi" 
 	"mesa-vulkan-radeon" "noto-fonts-cjk" "noto-fonts-emoji" "noto-fonts-ttf"
-	"numlockx" "nwg-look" "papirus-folders" "papirus-icon-theme" "poppler"
+	"numlockx" "papirus-folders" "papirus-icon-theme" "poppler"
 	"qt5-styleplugins" "qt5ct" "qt6ct" "rtkit" "sddm" "socklog-void"
-	"terminus-font" "timeshift" "ufw" "unzip" "vulkan-loader" "xarchiver" 
+	"terminus-font" "ufw" "unzip" "vulkan-loader" "xarchiver" 
 	"xfce4-clipman-plugin" "xfce4-screenshooter" "xfce4-whiskermenu-plugin"  
 	"xz" "zip"				
 )
