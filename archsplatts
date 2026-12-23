@@ -105,7 +105,7 @@ cp "zshrc" "$HOME/.zshrc"
 
 sudo chmod u+x "/etc/cron.weekly/fstrim"
 sudo chmod u+x "/etc/cron.weekly/maintenance"
-chmod u+x "$HOME/.config/mango/autostart.sh"
+chmod u+x "$HOME/.config/mango/autostart"
 chmod u+x "$HOME/.config/rofi/scripts"/*
 chmod u+x "$HOME/.scripts"/*
 
