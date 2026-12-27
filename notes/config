@@ -9,7 +9,13 @@ GRUB_CMDLINE_LINUX_DEFAULT="loglevel=3 amdgpu.ppfeaturemask=0xffffffff quiet spl
 GRUB_BACKGROUND=/usr/share/void-artwork/018.png
 
 sudo update-grub
+  
+# ─── FSTAB ──────────────────────────────────────────────────────────────────
 
+sudo micro/etc/fstab
+default,noatime (/ & /boot)
+sudo systemctl daemon-reload
+  
 # ─── NTSYNC ─────────────────────────────────────────────────────────────────
 
 sudo micro /etc/modules-load.d/ntsync.conf
