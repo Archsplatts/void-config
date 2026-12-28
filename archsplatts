@@ -47,14 +47,14 @@ MISC=(
 	"xz" "zip"				
 )
 
-TERM=( 
+TERM_PKGS=( 
 	"bat" "btop" "dust" "eza" "fastfetch" "jq" "micro" "starship" "trash-cli"
 	"wev" "xmirror" "xtools" "yazi" "zsh" "zsh-autosuggestions" 
 	"zsh-syntax-highlighting"
 )
 
 sudo xbps-install -Sy \
-"${APPS[@]}" "${MANGO[@]}" "${MISC[@]}" "${TERM[@]}"
+"${APPS[@]}" "${MANGO[@]}" "${MISC[@]}" "${TERM_PKGS[@]}"
 
 chsh -s /bin/zsh || echo "Changez le shell manuellement"; echo
 
