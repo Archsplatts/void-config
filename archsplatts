@@ -59,6 +59,7 @@ sudo xbps-install -Sy \
 "${APPS[@]}" "${MANGO[@]}" "${MISC[@]}" "${TERM[@]}"
 
 chsh -s /bin/zsh || echo "Changez le shell manuellement"
+echo
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}II.Gestion des services${NC}"
@@ -73,6 +74,7 @@ sudo ufw enable
 sudo rm -f /var/service/agetty-tty4
 sudo rm -f /var/service/agetty-tty5
 sudo rm -f /var/service/agetty-tty6
+echo
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}III.Copie des dotfiles${NC}"
@@ -109,6 +111,7 @@ sudo chmod u+x "/etc/cron.weekly/maintenance"
 chmod u+x "$HOME/.config/mango/autostart"
 chmod u+x "$HOME/.config/rofi/scripts"/*
 chmod u+x "$HOME/.scripts"/*
+echo
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}IV.Catppuccin papirus folders${NC}"
@@ -121,9 +124,11 @@ papirus-folders -C cat-mocha-lavender
 
 cd "$HOME"
 rm -rf "$HOME/void-config"
+echo
 
 echo -e "${VERT}╔════════════════════════════════════════╗${NC}"
 echo -e "${VERT}║  Installation terminée avec succès !   ║${NC}"
 echo -e "${VERT}╚════════════════════════════════════════╝${NC}\n"
 
 echo -e "${JAUNE}⚠ Veuillez redémarrer votre système pour appliquer tous les changements.${NC}\n"
+echo
